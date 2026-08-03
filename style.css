@@ -92,6 +92,14 @@ button {
     font-size: 12px;
 }
 
+.otp-box {
+    margin-top: 20px;
+}
+
+.hidden {
+    display: none;
+}
+
 .toggle-theme {
     position: absolute;
     top: 20px;
